@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-limit-control-schema
+      author: developer
+      changes:
+        - sql:
+            sql: CREATE SCHEMA IF NOT EXISTS limit_control;
+      rollback:
+        - sql:
+            sql: DROP SCHEMA IF EXISTS limit_control CASCADE;
